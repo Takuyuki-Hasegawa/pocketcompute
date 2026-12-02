@@ -1,3 +1,5 @@
+![PocketCompute — use your phone's CPU from your PC](docs/hero.png)
+
 # PocketCompute
 
 **Turn unused smartphones into extra computing power.**
