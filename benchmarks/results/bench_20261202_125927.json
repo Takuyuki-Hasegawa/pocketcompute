@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "n": 30000000,
+    "chunks": 600,
+    "phones": [
+      {
+        "manufacturer": "Xiaomi",
+        "model": "Redmi Note 9S",
+        "android": "12",
+        "sdk": "31",
+        "soc": "SM7125",
+        "abi": "arm64-v8a",
+        "cores": 8,
+        "mem_gb": 3.5,
+        "max_mhz_per_core": [
+          1804,
+          1804,
+          1804,
+          1804,
+          1804,
+          1804,
+          2323,
+          2323
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "mode": "PC only",
+      "wall_s": 4.84,
+      "primes": 1857859,
+      "per_worker": {
+        "PC": {
+          "tasks": 600,
+          "busy_s": 57.1,
+          "overhead_s": 0.63
+        }
+      },
+      "phone_after": [
+        {
+          "cpu_percent": 0.8,
+          "mhz": [
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            2323,
+            2323
+          ],
+          "battery_c": 27.0,
+          "battery_level": 57,
+          "max_zone_c": 37.0
+        }
+      ]
+    },
+    {
+      "mode": "phone only",
+      "wall_s": 3.93,
+      "primes": 1857859,
+      "per_worker": {
+        "Redmi_Note_9S": {
+          "tasks": 600,
+          "busy_s": 29.8,
+          "overhead_s": 1.56
+        }
+      },
+      "phone_after": [
+        {
+          "cpu_percent": 92.7,
+          "mhz": [
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            2323,
+            2323
+          ],
+          "battery_c": 27.0,
+          "battery_level": 57,
+          "max_zone_c": 43.2
+        }
+      ]
+    },
+    {
+      "mode": "PC + phone",
+      "wall_s": 2.21,
+      "primes": 1857859,
+      "per_worker": {
+        "PC": {
+          "tasks": 284,
+          "busy_s": 26.3,
+          "overhead_s": 0.09
+        },
+        "Redmi_Note_9S": {
+          "tasks": 316,
+          "busy_s": 15.6,
+          "overhead_s": 1.91
+        }
+      },
+      "phone_after": [
+        {
+          "cpu_percent": 84.2,
+          "mhz": [
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            1804,
+            2323,
+            2323
+          ],
+          "battery_c": 27.0,
+          "battery_level": 57,
+          "max_zone_c": 43.2
+        }
+      ]
+    }
+  ]
+}
